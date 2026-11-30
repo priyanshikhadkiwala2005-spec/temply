@@ -35,7 +35,7 @@ export default function Header() {
       <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-5 max-sm:pl-4 md:px-8">
         {/* LOGO */}
         {/* hover scale sirf desktop par: mobile par transform badge ki centering bigaad deta hai */}
-        <a href="#home" className="flex items-center gap-2 transition-transform lg:hover:scale-[1.02]">
+        <a href="#home" className="flex items-center gap-2 transition-transform lg:flex-1 lg:origin-left lg:hover:scale-[1.02]">
           <Brand centerBadge />
         </a>
 
@@ -53,7 +53,7 @@ export default function Header() {
         </nav>
 
         {/* RIGHT ACTION CTA */}
-        <div className="hidden items-center gap-3 lg:flex">
+        <div className="hidden items-center gap-3 lg:flex lg:flex-1 lg:justify-end">
           <Button href="#showcase" className="!min-h-10 !px-5 !py-2 !text-sm">
             Download App<ArrowRight size={15} aria-hidden="true" />
           </Button>
