@@ -34,15 +34,12 @@ export default function Header() {
     >
       <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-5 md:px-8">
         {/* LOGO */}
-        <a href="#home" className="flex items-center gap-2 transition-transform hover:scale-[1.02]">
-          <img
-            src="/ai-badge.gif"
-            alt="AI Generate"
-            width="26"
-            height="26"
-            className="-mr-2 h-[26px] w-[26px] shrink-0 -translate-y-3"
-          />
-          <Brand />
+        {/* mobile par logo center mein, 30px left, taaki screen ke left kinare aur menu button ke beech barabar jagah rahe */}
+        <a
+          href="#home"
+          className="flex items-center gap-2 transition-transform hover:scale-[1.02] max-lg:absolute max-lg:left-[calc(50%_-_1.875rem)] max-lg:top-1/2 max-lg:w-max max-lg:-translate-x-1/2 max-lg:-translate-y-1/2"
+        >
+          <Brand mobileBadgeFirst />
         </a>
 
         {/* DESKTOP NAVIGATION LINKS */}
@@ -69,7 +66,7 @@ export default function Header() {
         <button
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="flex h-10 w-10 items-center justify-center rounded-xl border border-plum/15 text-plum transition-colors hover:bg-mist/50 lg:hidden"
+          className="flex h-10 w-10 items-center justify-center rounded-xl border border-plum/15 text-plum transition-colors hover:bg-mist/50 max-lg:ml-auto lg:hidden"
           aria-expanded={mobileOpen}
           aria-label={mobileOpen ? 'Close Menu' : 'Open Menu'}
         >
