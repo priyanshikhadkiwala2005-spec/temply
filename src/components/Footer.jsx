@@ -7,6 +7,7 @@ const NAV = [
   ['Packages', '#packages'],
   ['How It Works', '#how-it-works'],
   ['About', '#about'],
+  ['For Business', '/business'],
 ]
 const PLATFORM = [
   ['Festival Post Editor', '#showcase'],
@@ -39,7 +40,8 @@ function Col({ title, links }) {
   )
 }
 
-export default function Footer() {
+export default function Footer({ base = '' }) {
+  const pre = (l) => l.map(([n, h]) => [n, base + h])
   return (
     <footer className="on-dark relative overflow-hidden bg-plum text-white">
       <div className="festive-animated-bg absolute inset-x-0 top-0 h-1 shadow-[0_0_12px_rgba(99,102,241,0.5)]" />
@@ -55,8 +57,8 @@ export default function Footer() {
             explore membership, rewards and referrals.
           </p>
         </div>
-        <Col title="Navigate" links={NAV} />
-        <Col title="Platform" links={PLATFORM} />
+        <Col title="Navigate" links={NAV.map(([n, h]) => [n, h.startsWith('/') ? h : base + h])} />
+        <Col title="Platform" links={pre(PLATFORM)} />
       </div>
       <div className="relative border-t border-white/10">
         <p className="mx-auto max-w-7xl px-5 py-6 text-sm text-mist md:px-8">

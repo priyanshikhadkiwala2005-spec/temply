@@ -10,9 +10,12 @@ const LINKS = [
   { name: 'Packages', href: '#packages' },
   { name: 'How It Works', href: '#how-it-works' },
   { name: 'About', href: '#about' },
+  { name: 'Business', href: '/business', abs: true },
 ]
 
-export default function Header() {
+// base: prefix for in-page links ('' on the main site, '/' on other pages like /business)
+export default function Header({ base = '' }) {
+  const hrefOf = (l) => (l.abs ? l.href : base + l.href)
   const [mobileOpen, setMobileOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
 
@@ -35,7 +38,7 @@ export default function Header() {
       <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-5 max-sm:pl-4 md:px-8">
         {/* LOGO */}
         {/* hover scale sirf desktop par: mobile par transform badge ki centering bigaad deta hai */}
-        <a href="#home" className="flex items-center gap-2 transition-transform lg:flex-1 lg:origin-left lg:hover:scale-[1.02]">
+        <a href={`${base}#home`} className="flex items-center gap-2 transition-transform lg:flex-1 lg:origin-left lg:hover:scale-[1.02]">
           <Brand centerBadge />
         </a>
 
@@ -44,7 +47,7 @@ export default function Header() {
           {LINKS.map((link) => (
             <a
               key={link.name}
-              href={link.href}
+              href={hrefOf(link)}
               className="text-sm font-medium text-plum/80 transition-colors hover:text-brand"
             >
               {link.name}
@@ -54,7 +57,7 @@ export default function Header() {
 
         {/* RIGHT ACTION CTA */}
         <div className="hidden items-center gap-3 lg:flex lg:flex-1 lg:justify-end">
-          <Button href="#showcase" className="!min-h-10 !px-5 !py-2 !text-sm">
+          <Button href={`${base}#showcase`} className="!min-h-10 !px-5 !py-2 !text-sm">
             Download App<ArrowRight size={15} aria-hidden="true" />
           </Button>
         </div>
@@ -78,7 +81,7 @@ export default function Header() {
             {LINKS.map((link) => (
               <a
                 key={link.name}
-                href={link.href}
+                href={hrefOf(link)}
                 onClick={() => setMobileOpen(false)}
                 className="rounded-lg px-3 py-2 text-base font-medium text-plum transition-colors hover:bg-mist/40 hover:text-brand"
               >
@@ -87,7 +90,7 @@ export default function Header() {
             ))}
             <div className="mt-2 pt-3 border-t border-plum/10">
               <Button
-                href="#showcase"
+                href={`${base}#showcase`}
                 onClick={() => setMobileOpen(false)}
                 className="w-full !min-h-11 justify-center !text-sm"
               >
