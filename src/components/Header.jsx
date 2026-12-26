@@ -43,12 +43,12 @@ export default function Header({ base = '' }) {
         </a>
 
         {/* DESKTOP NAVIGATION LINKS */}
-        <nav aria-label="Main Navigation" className="hidden items-center gap-6 lg:flex xl:gap-8">
+        <nav aria-label="Main Navigation" className="hidden items-center lg:flex lg:gap-4 xl:gap-8">
           {LINKS.map((link) => (
             <a
               key={link.name}
               href={hrefOf(link)}
-              className="text-sm font-medium text-plum/80 transition-colors hover:text-brand"
+              className="text-[13px] font-medium text-plum/80 xl:text-sm transition-colors hover:text-brand"
             >
               {link.name}
             </a>
