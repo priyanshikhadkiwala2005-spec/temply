@@ -11,56 +11,56 @@ const PLANS = [
     Icon: Sparkles,
     theme: 'free',
     name: 'Free',
-    subtitle: 'Get started with Temply',
+    subtitle: 'Get started with AI Business Tools',
     price: 'Free',
-    validity: 'Ongoing (to be confirmed)',
+    validity: 'Single login access',
     features: [
-      'Temply account and profile',
-      'Manual festival post editor',
-      'Earn Purchasing Points (registration, daily login, referrals)',
+      'Unified AI dashboard & account',
+      'Basic AI Branding & Content tools',
+      'Starter access to AI Creative Studio',
     ],
-    btnText: 'View plan details',
+    btnText: 'Get started free',
   },
   {
     Icon: User,
     theme: 'member',
-    name: 'Member',
-    subtitle: 'For individuals and growing referrers',
+    name: 'Growth',
+    subtitle: 'For individuals & growing businesses',
     price: '₹2,300',
-    validity: '1 year (to be confirmed)',
-    badge: 'Current plan',
+    validity: '1 year · All-in-One AI',
+    badge: 'Popular plan',
     popular: true,
     features: [
-      'Everything in Free',
-      'Referral commission eligibility (Level 1: 30%, Level 2: 5%)',
-      'Saved designs and full template library',
+      'Everything in Free + Multi-Model AI (ChatGPT, Claude, Gemini)',
+      'AI Website & Landing Page Builder',
+      'SMS, Email & WhatsApp Marketing Automation',
     ],
     btnText: 'View plan',
   },
   {
     Icon: MapPin,
     theme: 'business',
-    name: 'Business Listing',
-    subtitle: 'List your business on Temply',
+    name: 'Business Pro',
+    subtitle: 'Scale with Meta & Agentic AI',
     price: '₹10,000',
-    validity: '1 year (to be confirmed)',
+    validity: '1 year · Full Automation',
     features: [
-      'Business listing in the Temply directory',
-      'Website or catalogue link on your listing',
-      'Configure eligible coupon offers (subject to approval)',
+      'Everything in Growth + E-commerce & Web Apps',
+      'Facebook, Instagram & Messenger Meta Automation',
+      'AI Voice Assistant, Chatbots & CRM Lead Gen',
     ],
     btnText: 'View plan details',
   },
   {
     Icon: Crown,
     theme: 'premium',
-    name: 'Premium',
-    subtitle: 'Higher tier for established businesses',
+    name: 'Enterprise AI',
+    subtitle: 'Custom AI Agents & API Integrations',
     price: '₹23,000',
-    validity: '1 year (to be confirmed)',
+    validity: '1 year · Custom AI Suite',
     features: [
-      'Everything in Business Listing',
-      'Additional higher-tier benefits — to be confirmed',
+      'Everything in Business Pro',
+      'Custom AI Agents, third-party APIs & dedicated support',
     ],
     btnText: 'View plan details',
   },
@@ -150,16 +150,16 @@ export default function Packages() {
       <div className="relative mx-auto max-w-7xl px-5 md:px-8">
         <div className="max-w-5xl">
           <Reveal>
-            <Eyebrow>Membership plans</Eyebrow>
+            <Eyebrow>Pricing &amp; Plans</Eyebrow>
           </Reveal>
           <Reveal delay={0.08}>
             <h2 className="festive-animated-text mt-5 inline-block pb-1 pr-2 font-serif text-[clamp(1.65rem,3.2vw,2.85rem)] font-semibold leading-[1.15] tracking-tight">
-              Simple & Transparent Membership Plans
+              Simple &amp; Transparent AI Plans
             </h2>
           </Reveal>
           <Reveal delay={0.16}>
             <p className="mt-5 text-lg text-muted">
-              Choose the plan that fits your business, from free community access to premium business growth.
+              Choose the plan that fits your business, from free AI tools to full Agentic AI and custom integrations.
             </p>
           </Reveal>
         </div>

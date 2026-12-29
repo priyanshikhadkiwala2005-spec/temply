@@ -220,7 +220,7 @@ function FestivalPosterDeck() {
 
 export default function FinalCTA() {
   return (
-    <section className="bg-pale px-5 pb-20 max-md:pt-16 md:px-8 lg:pb-28">
+    <section id="contact" className="bg-pale px-5 pb-20 max-md:pt-16 md:px-8 lg:pb-28">
       {/* Container: Vibrant Festive Gradient with Soft Light Orange & Warm Glow */}
       <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-[radial-gradient(ellipse_at_92%_8%,rgba(251,191,36,0.40)_0%,transparent_42%),radial-gradient(ellipse_at_6%_6%,rgba(168,85,247,0.48)_0%,transparent_46%),radial-gradient(ellipse_at_70%_55%,rgba(236,72,153,0.32)_0%,transparent_44%),radial-gradient(ellipse_at_96%_100%,rgba(52,211,153,0.50)_0%,transparent_46%),radial-gradient(ellipse_at_12%_95%,rgba(34,211,238,0.48)_0%,transparent_50%),linear-gradient(135deg,#1e1b6e_0%,#1d3fb8_28%,#2563eb_54%,#0ea5e9_82%,#5eead4_100%)] p-1 shadow-[0_30px_70px_-20px_rgba(29,78,216,0.45)]">
         {/* Subtle Ambient Grain & Festive Colorful Glow Flares */}
@@ -245,34 +245,34 @@ export default function FinalCTA() {
               <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1 text-xs font-semibold tracking-wide text-white backdrop-blur-md">
                 <span className="flex h-2 w-2 rounded-full bg-white animate-ping" />
                 <Sparkles size={12} className="text-mist" />
-                <span>FREE SIGN-UP · 100 POINTS INSTANT BONUS</span>
+                <span>ONE PLATFORM · MULTIPLE AI MODELS · SINGLE LOGIN</span>
               </div>
             </Reveal>
 
             <Reveal delay={0.08}>
               <h2 className="festive-shimmer-text mt-4 inline-block pb-1 pr-2 font-serif text-3xl font-semibold leading-[1.08] tracking-tight sm:text-4xl md:text-5xl lg:text-[3.25rem]">
-                One Platform.{' '}
+                Work Smart.{' '}
                 <span className="underline decoration-white/40 underline-offset-8">
-                  Complete Growth.
+                  Go Digital with AI.
                 </span>
               </h2>
             </Reveal>
 
             <Reveal delay={0.14}>
               <p className="mt-4 text-base leading-relaxed text-mist/95 sm:text-lg">
-                Create festival posts, showcase your business catalogue, and activate a transparent{' '}
-                <strong className="font-semibold text-white">30% + 5% two-level referral engine</strong>{' '}
-                — all from one single verified account.
+                Create logos, websites, marketing campaigns, chatbots, videos, images, automation workflows, and{' '}
+                <strong className="font-semibold text-white">custom AI agents</strong>{' '}
+                using multiple AI technologies from one unified dashboard.
               </p>
             </Reveal>
 
-            {/* SRS Key Pillars Checklist */}
+            {/* Key Pillars Checklist */}
             <Reveal delay={0.2}>
               <ul className="mt-6 space-y-2.5">
                 {[
-                  'Instant 100 Welcome Points credited on free registration (SRS 9.1)',
-                  '365-Day business membership validity with verified status (SRS 7.1)',
-                  'Two-level referral network: 30% direct & 5% indirect payouts (SRS 8.1)',
+                  'ChatGPT, Claude, Gemini & third-party AI APIs in one place',
+                  'Complete Branding, Website, Digital Marketing & Meta Automation',
+                  'Agentic AI, Voice Assistants & scalable future AI integrations',
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-2.5 text-xs sm:text-sm text-white">
                     <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-white text-plum shadow-sm">
@@ -293,15 +293,15 @@ export default function FinalCTA() {
                   className="group relative inline-flex items-center gap-2.5 overflow-hidden rounded-2xl bg-white px-7 py-3.5 text-sm sm:text-base font-bold text-plum shadow-[0_20px_40px_-10px_rgba(0,0,0,0.35)] transition-all duration-300 hover:scale-[1.03] hover:bg-mist active:scale-95"
                 >
                   <Sparkles size={18} className="text-brand transition-transform group-hover:rotate-12" />
-                  <span>Claim Your Free 100 Points</span>
+                  <span>Get Started Today</span>
                   <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
                 </button>
 
                 <a
-                  href="#showcase"
+                  href="#features"
                   className="inline-flex items-center gap-2 rounded-2xl border border-white/30 bg-white/10 px-5 py-3.5 text-sm sm:text-base font-semibold text-white backdrop-blur-md transition-all hover:bg-white/20 hover:border-white/50"
                 >
-                  Explore Showcase
+                  Explore AI Solutions
                 </a>
               </div>
             </Reveal>

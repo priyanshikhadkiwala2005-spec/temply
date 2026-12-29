@@ -25,28 +25,28 @@ export default function Hero() {
       <div className="relative mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)] items-center gap-10 px-5 pb-20 pt-10 md:px-8 lg:min-h-[calc(100vh-72px)] lg:grid-cols-[1.05fr_1fr] lg:pb-16 lg:pt-6">
         <motion.div variants={stagger} initial="hidden" animate="show" className="relative z-10 min-w-0">
           <motion.div variants={item}>
-            <Eyebrow>Festival-ready business platform</Eyebrow>
+            <Eyebrow>One Platform · Multiple AI Models · Unlimited Possibilities</Eyebrow>
           </motion.div>
           <motion.h1
             variants={item}
-            className="festive-animated-text mt-6 inline-block pb-1 pr-2 font-serif text-[clamp(2.4rem,7.2vw,5.9rem)] font-semibold leading-[1.04] tracking-tight"
+            className="festive-animated-text mt-6 inline-block pb-1 pr-2 font-serif text-[clamp(2.2rem,5.5vw,4.6rem)] font-semibold leading-[1.06] tracking-tight"
           >
-            Celebrate.
+            One Platform.
             <br />
-            Create.
+            Multiple AI Models.
             <br />
-            Grow.
+            Endless Possibilities.
           </motion.h1>
           <motion.p variants={item} className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-            Festivo brings festival post creation, business discovery, membership benefits and a rewards
-            experience into one platform, so every celebration becomes a chance to connect with customers.
+            Transform your business with intelligent AI, automation, and digital solutions. Make your business
+            smart, digital, and AI-powered from one unified dashboard.
           </motion.p>
           <motion.div variants={item} className="mt-9 flex flex-wrap gap-3">
-            <Button href="#showcase">
-              Explore the Platform <ArrowRight size={18} aria-hidden="true" />
+            <Button href="#features">
+              Explore AI Solutions <ArrowRight size={18} aria-hidden="true" />
             </Button>
-            <Button href="#features" variant="secondary">
-              Discover Features
+            <Button href="#contact" variant="secondary">
+              Get Started Today
             </Button>
           </motion.div>
         </motion.div>

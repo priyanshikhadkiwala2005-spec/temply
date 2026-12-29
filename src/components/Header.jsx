@@ -5,16 +5,18 @@ import Button from './ui/Button'
 
 const LINKS = [
   { name: 'Home', href: '#home' },
-  { name: 'Features', href: '#features' },
-  { name: 'Platform', href: '#showcase' },
-  { name: 'Packages', href: '#packages' },
-  { name: 'How It Works', href: '#how-it-works' },
-  { name: 'About', href: '#about' },
-  { name: 'Business', href: '/business', abs: true },
+  { name: 'About Us', href: '#about' },
+  { name: 'AI Solutions', href: '#features' },
+  { name: 'Branding & Design', href: '#showcase', tab: 'create' },
+  { name: 'Website Dev', href: '#showcase', tab: 'membership' },
+  { name: 'Marketing', href: '#how-it-works' },
+  { name: 'Automation', href: '#spotlight' },
+  { name: 'Creative Studio', href: '#platform' },
+  { name: 'Contact Us', href: '#contact' },
 ]
 
 // base: prefix for in-page links ('' on the main site, '/' on other pages like /business)
-export default function Header({ base = '' }) {
+export default function Header({ base = '', onSelectTab }) {
   const hrefOf = (l) => (l.abs ? l.href : base + l.href)
   const [mobileOpen, setMobileOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
@@ -35,20 +37,21 @@ export default function Header({ base = '' }) {
           : 'bg-pale/80 backdrop-blur-sm border-b border-plum/5'
       }`}
     >
-      <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-5 max-sm:pl-4 md:px-8">
+      <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-4 px-5 max-sm:pl-4 md:px-8 lg:gap-6">
         {/* LOGO */}
         {/* hover scale sirf desktop par: mobile par transform badge ki centering bigaad deta hai */}
-        <a href={`${base}#home`} className="flex items-center gap-2 transition-transform lg:flex-1 lg:origin-left lg:hover:scale-[1.02]">
+        <a href={`${base}#home`} className="flex shrink-0 items-center gap-2 transition-transform lg:origin-left lg:hover:scale-[1.02]">
           <Brand centerBadge />
         </a>
 
         {/* DESKTOP NAVIGATION LINKS */}
-        <nav aria-label="Main Navigation" className="hidden items-center lg:flex lg:gap-4 xl:gap-8">
+        <nav aria-label="Main Navigation" className="hidden min-w-0 flex-1 items-center justify-center lg:flex lg:gap-3.5 xl:gap-5">
           {LINKS.map((link) => (
             <a
               key={link.name}
               href={hrefOf(link)}
-              className="text-[13px] font-medium text-plum/80 xl:text-sm transition-colors hover:text-brand"
+              onClick={() => link.tab && onSelectTab?.(link.tab)}
+              className="whitespace-nowrap text-[12px] font-medium text-plum/80 xl:text-[13px] transition-colors hover:text-brand"
             >
               {link.name}
             </a>
@@ -56,9 +59,9 @@ export default function Header({ base = '' }) {
         </nav>
 
         {/* RIGHT ACTION CTA */}
-        <div className="hidden items-center gap-3 lg:flex lg:flex-1 lg:justify-end">
-          <Button href={`${base}#showcase`} className="!min-h-10 !px-5 !py-2 !text-sm">
-            Download App<ArrowRight size={15} aria-hidden="true" />
+        <div className="hidden shrink-0 items-center gap-3 lg:flex lg:justify-end">
+          <Button href={`${base}#contact`} className="!min-h-10 !px-4 !py-2 !text-xs xl:!text-sm whitespace-nowrap">
+            Get Started<ArrowRight size={15} aria-hidden="true" />
           </Button>
         </div>
 
@@ -82,7 +85,10 @@ export default function Header({ base = '' }) {
               <a
                 key={link.name}
                 href={hrefOf(link)}
-                onClick={() => setMobileOpen(false)}
+                onClick={() => {
+                  if (link.tab) onSelectTab?.(link.tab)
+                  setMobileOpen(false)
+                }}
                 className="rounded-lg px-3 py-2 text-base font-medium text-plum transition-colors hover:bg-mist/40 hover:text-brand"
               >
                 {link.name}

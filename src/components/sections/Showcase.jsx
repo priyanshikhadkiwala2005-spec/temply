@@ -82,11 +82,11 @@ export default function Showcase({ active, setActive }) {
       <div className="relative mx-auto my-auto w-full max-w-7xl px-5 md:px-8">
         <div className="mx-auto max-w-3xl text-center">
           <Reveal className="flex justify-center">
-            <Eyebrow light>Product showcase</Eyebrow>
+            <Eyebrow light>Unified AI Dashboard</Eyebrow>
           </Reveal>
           <Reveal delay={0.08}>
             <h2 className="festive-shimmer-text mt-2 inline-block pb-1 pr-2 font-serif text-2xl font-semibold leading-tight sm:text-3xl md:text-4xl lg:text-[2.6rem]">
-              Simple Tools. Meaningful Engagement.
+              One Platform. Multiple AI Models.
             </h2>
           </Reveal>
         </div>

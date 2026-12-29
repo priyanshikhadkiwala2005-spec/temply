@@ -5,24 +5,24 @@ import { item } from '../ui/motion'
 
 const PHASES = [
   {
-    label: 'Phase 1',
-    title: 'Initial product experience',
-    text: 'The core platform: accounts, festival post editor, business membership, points and rewards, and the referral network.',
-    status: 'In Development',
+    label: 'Core Suite',
+    title: 'Unified AI Dashboard',
+    text: 'Single login access to AI Business Branding, Logo Design, Website Development, and AI Creative Studio.',
+    status: 'Active',
     on: true,
   },
   {
-    label: 'Phase 2',
-    title: 'Expanded application experience',
-    text: 'Additional creative tools and enhancements, to be evaluated and scoped separately once the core platform is in place.',
-    status: 'Planned',
+    label: 'Automation',
+    title: 'Marketing & Meta Engine',
+    text: 'SMS, Email & WhatsApp Marketing, Meta Automation, CRM Lead Generation, and AI Chatbots.',
+    status: 'Active',
     on: true,
   },
   {
-    label: 'Next Steps',
-    title: 'Further development and integration',
-    text: 'Remaining integrations, testing and refinement before any public release.',
-    status: 'Planned',
+    label: 'Future Ready',
+    title: 'Advanced AI Integrations',
+    text: 'Seamless integration of ChatGPT, Claude, Gemini, custom AI agents, and upcoming AI technologies.',
+    status: 'Scalable',
     on: true,
   },
 ]
@@ -32,23 +32,22 @@ export default function Progress() {
     <section id="progress" className="bg-pale py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="w-full">
-          <Reveal><Eyebrow>Project progress</Eyebrow></Reveal>
+          <Reveal><Eyebrow>Platform Architecture</Eyebrow></Reveal>
           <Reveal delay={0.08}>
             <h2 className="mt-5 font-serif text-3xl sm:text-4xl md:text-[38px] lg:text-[46px] xl:text-5xl font-semibold leading-[1.15] tracking-tight text-plum md:whitespace-nowrap">
-              <span className="festive-animated-text inline-block pb-[0.2em] -mb-[0.2em] pr-1">
-                Building the Experience, One Step at a Time
+              <span className="festive-animated-text inline-block">
+                All-in-One AI Platform, Built for Scale
               </span>
             </h2>
           </Reveal>
           <Reveal delay={0.16}>
             <p className="mt-5 max-w-2xl text-lg text-muted">
-              Festivo is a work in progress. This is where the project stands and where it is heading.
+              One unified platform combining multiple AI models, third-party APIs, and business automation.
             </p>
           </Reveal>
         </div>
 
         <Stagger data-stack="" className="relative mt-16 grid gap-6 md:grid-cols-3 max-md:mt-10 max-md:gap-5">
-          {/* mobile par cards stack hote hain, isliye purani timeline line hide */}
           <div aria-hidden="true" className="absolute left-[1.05rem] top-3 bottom-3 w-px bg-gradient-to-b from-brand to-mist hidden" />
           {PHASES.map(({ label, title, text, status, on }) => (
             <motion.div

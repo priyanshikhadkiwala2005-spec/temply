@@ -3,7 +3,7 @@ import { animate, motion, useInView, useReducedMotion } from 'framer-motion'
 import { Sparkles, BadgeCheck, Coins } from 'lucide-react'
 import { useLoop } from '../../mobile/useIsMobile'
 
-const WORDS = ['Happy Diwali', 'Happy Holi', 'Eid Mubarak', 'Merry Christmas']
+const WORDS = ['ChatGPT', 'Claude AI', 'Gemini', 'Custom Agents']
 
 function Typewriter() {
   const reduced = useReducedMotion()
@@ -42,7 +42,7 @@ function Shimmer() {
     <div className="relative h-16 w-24 shrink-0 overflow-hidden rounded-xl bg-gradient-to-br from-plum to-brand p-2.5 shadow-inner">
       <BadgeCheck size={14} className="festive-bright-cycle" aria-hidden="true" />
       <p className="mt-3 text-[10px] font-extrabold tracking-wider">
-        <span className="festive-bright-text inline-block">MEMBER</span>
+        <span className="festive-bright-text inline-block">AI HUB</span>
       </p>
       <motion.span
         aria-hidden="true"
@@ -68,7 +68,7 @@ function Counter() {
       <p className="font-serif text-2xl font-bold leading-none">
         <span className="festive-animated-text inline-block">{n}</span>
       </p>
-      <p className="mt-0.5 text-[9px] font-medium text-muted">sample pts</p>
+      <p className="mt-0.5 text-[9px] font-medium text-muted">automation</p>
       <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-white shadow-inner">
         <div
           className="festive-progress-flow h-full rounded-full transition-[width] duration-100 shadow-[0_0_8px_rgba(34,211,238,0.4)]"
@@ -80,10 +80,9 @@ function Counter() {
 }
 
 const CARDS = [
-  { Icon: Sparkles, t: 'Festive posts', d: 'Templates in every festival mood', Visual: Typewriter },
-  { Icon: BadgeCheck, t: 'Membership', d: 'One clear member profile', Visual: Shimmer },
-  { Icon: Coins, t: 'Rewards', d: 'Points you can follow', Visual: Counter },
-
+  { Icon: Sparkles, t: 'Multi-Model AI', d: 'ChatGPT, Claude, Gemini & APIs', Visual: Typewriter },
+  { Icon: BadgeCheck, t: 'Unified Login', d: 'All 8 AI categories in one dashboard', Visual: Shimmer },
+  { Icon: Coins, t: 'Automation', d: 'Marketing, Meta & Agentic workflows', Visual: Counter },
 ]
 
 export default function BenefitStack() {

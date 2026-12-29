@@ -7,9 +7,9 @@ import { Reveal } from '../ui/Reveal'
 import { useLoop } from '../../mobile/useIsMobile'
 
 const FLOW = [
-  { Icon: Crown, t: 'Membership', d: 'unlocks the creative and business tools' },
-  { Icon: Coins, t: 'Rewards', d: 'recognise activity with traceable points' },
-  { Icon: Users, t: 'Referrals', d: 'grow the network through shared links' },
+  { Icon: Crown, t: 'Meta Automation', d: 'Facebook, Instagram & Messenger automation with instant lead generation' },
+  { Icon: Coins, t: 'Agentic AI', d: 'AI Voice Assistants, customer support & business workflow automation' },
+  { Icon: Users, t: 'Marketing Suite', d: 'SMS, Email, WhatsApp marketing, SEO & paid advertising' },
 ]
 
 function Ring({ value = 0.4 }) {
@@ -34,8 +34,8 @@ function Ring({ value = 0.4 }) {
           transform="rotate(-90 55 55)"
         />
       </svg>
-      <span className="festive-animated-text absolute font-serif text-2xl font-bold leading-none">
-        2/5
+      <span className="festive-animated-text absolute font-serif text-xl font-bold leading-none">
+        AI
       </span>
     </div>
   )
@@ -63,12 +63,12 @@ export default function Spotlight() {
               <div aria-hidden="true" className="absolute -right-10 -top-10 h-40 w-40 rounded-full bg-lav/30" />
               <Crown className="festive-color-cycle drop-shadow-[0_0_8px_rgba(251,191,36,0.6)]" size={26} aria-hidden="true" />
               <p className="festive-animated-text mt-10 inline-block pb-1 pr-2 font-serif text-2xl font-semibold sm:text-3xl">
-                Business Membership
+                Unified AI Hub
               </p>
-              <p className="mt-1 text-sm text-mist">Sample plan · 365-day validity</p>
+              <p className="mt-1 text-sm text-mist">ChatGPT · Claude · Gemini · Custom APIs</p>
               <div className="mt-8 flex justify-between text-xs text-mist">
-                <span>MEMBER<br /><b className="text-base text-white">Your Business</b></span>
-                <span className="text-right">ID<br /><b className="text-base text-white">FV-DEMO-0001</b></span>
+                <span>ACCESS<br /><b className="text-base text-white">Single Login</b></span>
+                <span className="text-right">STATUS<br /><b className="text-base text-white">All Models Active</b></span>
               </div>
             </motion.div>
           </motion.div>
@@ -83,16 +83,16 @@ export default function Spotlight() {
             <motion.div animate={loop({ y: [0, 10, 0] })} transition={{ duration: 8, repeat: Infinity, ease: 'easeInOut' }}
               className="rounded-2xl border border-white bg-white/90 p-5 shadow-[0_30px_60px_-25px_rgba(10,42,143,0.55)]">
               <p className="festive-animated-text inline-block text-xs font-bold uppercase tracking-wider">
-                Rewards dashboard
+                Automation engine
               </p>
               <div className="mt-2 flex items-end gap-2">
-                <span className="festive-animated-text inline-block font-serif text-5xl font-bold leading-none">
-                  100
+                <span className="festive-animated-text inline-block font-serif text-4xl font-bold leading-none">
+                  99.8%
                 </span>
-                <span className="pb-1 text-sm text-muted">sample pts</span>
+                <span className="pb-1 text-sm text-muted">uptime</span>
               </div>
               <div className="mt-4 space-y-2 text-sm">
-                {[['Welcome reward', '+100'], ['Daily login', '+5']].map(([a, b]) => (
+                {[['WhatsApp & Meta Bot', 'Active'], ['CRM Lead Sync', 'Real-time']].map(([a, b]) => (
                   <div key={a} className="flex justify-between rounded-lg bg-pale px-3 py-2">
                     <span>{a}</span><span className="font-semibold text-brand">{b}</span>
                   </div>
@@ -112,24 +112,24 @@ export default function Spotlight() {
               className="flex items-center gap-3 rounded-2xl bg-white p-3 pr-5 shadow-[0_25px_50px_-20px_rgba(10,42,143,0.6)]">
               <div className="scale-75 sm:scale-90" style={{ margin: '-10px' }}><Ring value={0.4} /></div>
               <div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-muted">Referrals</p>
-                <p className="font-serif text-lg font-semibold text-plum">Sample progress</p>
+                <p className="text-xs font-semibold uppercase tracking-wider text-muted">Multi-Model</p>
+                <p className="font-serif text-lg font-semibold text-plum">AI Sync</p>
               </div>
             </motion.div>
           </motion.div>
         </div>
 
         <div className="order-1 lg:order-2">
-          <Reveal><Eyebrow>Membership &amp; rewards spotlight</Eyebrow></Reveal>
+          <Reveal><Eyebrow>Automation &amp; AI Solutions</Eyebrow></Reveal>
           <Reveal delay={0.08}>
             <h2 className="festive-animated-text mt-5 inline-block pb-1 pr-2 font-serif text-4xl font-semibold leading-[1.1] tracking-tight md:text-5xl">
-              Membership, rewards and referrals, working together
+              Marketing, automation and AI agents working together
             </h2>
           </Reveal>
           <Reveal delay={0.16}>
             <p className="mt-6 max-w-lg text-lg leading-relaxed text-muted">
-              Membership gives a business its tools. Rewards make everyday activity feel recognised.
-              Referrals let the community grow through people who already trust you.
+              Combine WhatsApp chatbots, Meta automation, CRM lead generation, and custom AI voice agents
+              into one unified growth engine for your business.
             </p>
           </Reveal>
           <Reveal delay={0.24}>

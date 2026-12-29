@@ -29,7 +29,7 @@ export default function App() {
       </a>
       {/* Mobile only: phuljhadi progress + festive scroll engine */}
       <MobileFestive />
-      <Header />
+      <Header onSelectTab={setTab} />
       <main id="main">
         {/* Har DeckCard mobile par ek stacked "greeting card" hai; desktop par plain div */}
         <DeckCard index={0}>
@@ -37,7 +37,7 @@ export default function App() {
           <FestivalStage />
         </DeckCard>
         <DeckCard index={1} tone="marigold">
-          <Intro />
+          <Why />
         </DeckCard>
         <DeckCard index={2} tone="lavender">
           <Features onPreview={setTab} />
@@ -52,7 +52,7 @@ export default function App() {
           <Spotlight />
         </DeckCard>
         <DeckCard index={6} tone="marigold">
-          <Why />
+          <Intro />
         </DeckCard>
         <DeckCard index={7} tone="rose">
           <Progress />

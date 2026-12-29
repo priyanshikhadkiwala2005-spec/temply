@@ -9,7 +9,7 @@ function MiniCreate() {
   return (
     <div className="relative h-28 overflow-hidden rounded-xl bg-[radial-gradient(ellipse_at_85%_15%,rgba(253,230,138,0.4)_0%,transparent_50%),linear-gradient(135deg,#701a75_0%,#0ea5e9_35%,#06b6d4_70%,#f59e0b_100%)] p-3 shadow-md">
       <div className="absolute -right-4 -top-4 h-14 w-14 rounded-full bg-white/20 blur-sm" />
-      <p className="font-serif text-lg font-semibold text-white drop-shadow-xs">Happy Diwali</p>
+      <p className="font-serif text-lg font-semibold text-white drop-shadow-xs">AI Brand &amp; Web</p>
       <div className="mt-2 flex gap-1.5">
         {[0, 1, 2].map((i) => (
           <span key={i} className="h-1.5 flex-1 rounded-full bg-white/50 shadow-xs" />
@@ -17,7 +17,7 @@ function MiniCreate() {
       </div>
       <div className="mt-6 inline-flex items-center gap-1.5 rounded-md bg-white/95 px-2 py-1 text-[10px] font-semibold text-plum shadow-xs">
         <span className="h-1.5 w-1.5 rounded-full bg-gradient-to-r from-cyan-500 to-amber-400" />
-        Your Business
+        Single Login
       </div>
     </div>
   )
@@ -27,15 +27,15 @@ function MiniEngage() {
     <div className="h-28 rounded-xl border border-mist bg-white p-3 shadow-xs">
       <div className="flex items-center gap-2">
         <span className="festive-animated-bg grid h-8 w-8 place-items-center rounded-lg font-serif text-sm font-bold text-white shadow-xs">
-          B
+          AI
         </span>
         <div>
-          <p className="text-xs font-semibold text-plum">Sample Business</p>
-          <p className="text-[10px] text-muted">Offer · Festival special</p>
+          <p className="text-xs font-semibold text-plum">Multi-Model Hub</p>
+          <p className="text-[10px] text-muted">ChatGPT · Claude · Gemini</p>
         </div>
       </div>
       <div className="mt-4 flex items-center gap-1.5 rounded-lg bg-mist/70 px-2 py-2 text-[11px] font-semibold text-plum">
-        <Link2 size={12} aria-hidden="true" /> Visit website
+        <Link2 size={12} aria-hidden="true" /> Best AI for every task
       </div>
     </div>
   )
@@ -45,28 +45,28 @@ function MiniReward() {
     <div className="h-28 rounded-xl border border-mist bg-white p-3 shadow-xs">
       <div className="flex items-center justify-between">
         <span className="flex items-center gap-1.5 text-xs font-semibold text-plum">
-          <Gift size={14} className="festive-color-cycle" aria-hidden="true" /> Points
+          <Gift size={14} className="festive-color-cycle" aria-hidden="true" /> Automation
         </span>
-        <span className="festive-animated-text font-serif text-xl font-bold">100</span>
+        <span className="festive-animated-text font-serif text-xl font-bold">24/7</span>
       </div>
       <div className="mt-4 h-2 rounded-full bg-mist/80">
         <motion.div
           initial={{ width: 0 }}
-          whileInView={{ width: '60%' }}
+          whileInView={{ width: '85%' }}
           viewport={{ once: true }}
           transition={{ duration: 1.2, delay: 0.4 }}
           className="h-2 rounded-full bg-gradient-to-r from-blue-600 via-sky-500 via-cyan-500 to-amber-400 shadow-[0_0_8px_rgba(99,102,241,0.45)]"
         />
       </div>
-      <p className="mt-2 text-[10px] text-muted">Sample progress to next reward</p>
+      <p className="mt-2 text-[10px] text-muted">WhatsApp, Meta &amp; CRM active</p>
     </div>
   )
 }
 
 const STEPS = [
-  { n: '01', title: 'Create', text: 'Explore festival templates and prepare promotional content.', Mini: MiniCreate },
-  { n: '02', title: 'Engage', text: 'Present business promotions and encourage customer interaction.', Mini: MiniEngage },
-  { n: '03', title: 'Reward', text: 'Showcase the rewards and referral experience.', Mini: MiniReward },
+  { n: '01', title: 'Single Login', text: 'Access all 8 AI service categories and third-party AI APIs from one unified dashboard.', Mini: MiniCreate },
+  { n: '02', title: 'Select AI Model', text: 'Use ChatGPT, Claude, Gemini, or creative AI models tailored to your exact task.', Mini: MiniEngage },
+  { n: '03', title: 'Automate & Grow', text: 'Launch websites, marketing campaigns, AI agents, and Meta workflows effortlessly.', Mini: MiniReward },
 ]
 
 /* Mobile only: chhota sa diya jo timeline par step aate hi jal uthta hai */
@@ -147,7 +147,7 @@ export default function HowItWorks() {
           </Reveal>
           <Reveal delay={0.08}>
             <h2 className="festive-animated-text mt-5 inline-block pb-1 pr-2 font-serif text-[clamp(1.85rem,3.4vw,3.15rem)] font-semibold leading-[1.15] tracking-tight lg:whitespace-nowrap">
-              Three steps from idea to reward
+              Three steps from idea to AI execution
             </h2>
           </Reveal>
         </div>
